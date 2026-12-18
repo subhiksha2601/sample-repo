@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Online resume of Subhiksha M V, Computer Science and Engineering student.">
+  <meta name="author" content="Subhiksha M V">
+  <title>Subhiksha M V | Computer Science &amp; Engineering</title>
+  <style>
+    :root { --ink:#18213d; --muted:#56627c; --accent:#5146b9; --paper:#fff; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0; padding:38px 18px; color:var(--ink);
+      font-family:Inter,"Segoe UI",Arial,Helvetica,sans-serif; line-height:1.62;
+      background:
+        radial-gradient(ellipse at 12% 8%,rgba(95,77,230,.55),transparent 38%),
+        radial-gradient(ellipse at 88% 88%,rgba(0,184,196,.38),transparent 40%),
+        linear-gradient(135deg,#101a3a 0%,#27336d 48%,#0b5367 100%);
+      background-attachment:fixed;
+    }
+    .page { width:min(100%,940px); margin:0 auto; overflow:hidden; background:var(--paper); border-radius:22px; box-shadow:0 28px 90px rgba(4,10,35,.3); }
+    header { padding:54px 64px 42px; color:#fff; background:linear-gradient(115deg,#202b64 0%,#5146b9 54%,#087d91 100%); }
+    h1 { margin:0; font-size:clamp(2.3rem,6vw,3.8rem); line-height:1.08; letter-spacing:-1.8px; font-weight:800; }
+    .role { margin:13px 0 22px; color:#e6ecff; font-size:1.18rem; font-weight:650; }
+    .summary { max-width:760px; margin:0; color:#f4f6ff; font-size:1.02rem; }
+    .contact { display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:25px; font-size:.94rem; }
+    .contact a { color:#fff; text-decoration:underline; text-underline-offset:3px; }
+    main { padding:42px 64px 46px; }
+    section { margin:0 0 32px; }
+    h2 { margin:0 0 12px; color:#202b64; font-size:1.24rem; font-weight:800; }
+    h3 { margin:0; color:#192544; font-size:1.06rem; line-height:1.4; }
+    p { margin:7px 0 0; }
+    .muted,.meta { color:var(--muted); }
+    .meta { font-size:.93rem; }
+    .entry { margin:0 0 18px; }
+    .entry-top { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 18px; align-items:baseline; }
+    ul { margin:8px 0 0; padding-left:21px; }
+    li { margin:5px 0; padding-left:2px; }
+    .actions { display:flex; justify-content:center; gap:12px; padding:0 24px 34px; }
+    .button { border:0; border-radius:999px; padding:11px 20px; color:#fff; background:#4d43c8; font:inherit; font-weight:700; cursor:pointer; }
+    .button.secondary { color:#27336d; background:#edf0ff; }
+    footer { padding:18px 64px 26px; color:#66718a; background:#f7f8fc; font-size:.85rem; }
+    @media(max-width:680px) {
+      body { padding:12px; } .page { border-radius:16px; }
+      header { padding:36px 25px 30px; } main { padding:30px 25px 36px; }
+      footer { padding:18px 25px 24px; } .entry-top { display:block; }
+    }
+    @media print {
+      @page { size:A4; margin:14mm; }
+      body { padding:0; background:#fff; color:#111; }
+      .page { width:100%; border-radius:0; box-shadow:none; }
+      header { padding:24px 28px; background:#fff !important; color:#111 !important; }
+      h1,.role,.summary,.contact,.contact a { color:#111 !important; }
+      main { padding:24px 28px; } h2 { color:#111; }
+      a { color:#111; text-decoration:none; }
+      .actions,footer { display:none; }
+      section,.entry { break-inside:avoid; }
+      * { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Subhiksha M V</h1>
+      <p class="role">Computer Science &amp; Engineering Student</p>
+      <p class="summary">
+        Computer Science and Engineering student interested in software development and
+        practical technology solutions. Built a web-based civic complaint portal that
+        connects citizens with Gram Panchayat officials and supports transparent complaint
+        tracking.
+      </p>
+      <nav class="contact" aria-label="Professional links">
+        <a href="https://www.linkedin.com/in/subhiksha-subhiksha-m-v-748892408/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/subhiksha2601" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://shreyajayakanth.github.io/GramConnect-Village/" target="_blank" rel="noopener noreferrer">GramConnect Project</a>
+      </nav>
+    </header>
+    <main>
+      <section aria-labelledby="education">
+        <h2 id="education">Education</h2>
+        <div class="entry">
+          <div class="entry-top">
+            <h3>Bachelor of Engineering — Computer Science &amp; Engineering</h3>
+            <span class="meta">Currently pursuing</span>
+          </div>
+          <p class="muted">Visvesvaraya Technological University (VTU), Karnataka</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="skills">
+        <h2 id="skills">Technical Skills</h2>
+        <p><strong>Programming Languages:</strong> C, Java, Python</p>
+        <p><strong>Web Technologies:</strong> HTML, CSS, JavaScript</p>
+        <p><strong>Database:</strong> Google Firestore</p>
+        <p><strong>Development Areas:</strong> Frontend development, backend integration, web application development</p>
+      </section>
+
+      <section aria-labelledby="projects">
+        <h2 id="projects">Projects</h2>
+        <article class="entry">
+          <div class="entry-top">
+            <h3>Digital Complaint Portal for Gram Panchayat — GramConnect</h3>
+            <span class="meta">Community Project</span>
+          </div>
+          <p>
+            Built a web-based civic complaint portal concept for reporting local issues
+            including roads, water supply, drainage, streetlights, sanitation and waste
+            management, with complaint review and status updates for Gram Panchayat officials.
+          </p>
+          <ul>
+            <li>Designed a citizen-facing interface for submitting civic complaints and tracking progress.</li>
+            <li>Implemented the frontend using HTML, CSS and JavaScript.</li>
+            <li>Used Python for backend development and Google Firestore for data storage.</li>
+            <li>Integrated Google location services for location-related complaint information.</li>
+            <li>Focused on improving citizen–official communication, reducing paperwork and supporting transparency.</li>
+          </ul>
+          <p><strong>Project:</strong> <a href="https://shreyajayakanth.github.io/GramConnect-Village/" target="_blank" rel="noopener noreferrer">View GramConnect</a></p>
+        </article>
+      </section>
+
+      <section aria-labelledby="coursework">
+        <h2 id="coursework">Relevant Coursework</h2>
+        <p class="muted">Programming in C, Java Programming, Data Structures, Operating Systems</p>
+      </section>
+    </main>
+    <div class="actions">
+      <button class="button" type="button" onclick="window.print()">Download / Print Resume</button>
+      <button class="button secondary" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to top</button>
+    </div>
+    <footer>© <span id="year">2026</span> Subhiksha M V · Online resume</footer>
+  </div>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
